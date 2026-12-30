@@ -1,0 +1,67 @@
+<div class="fr"><section class="cta-band">
+  <div class="wrap cta-inner">
+    <div><h2>Worried about your foundation? Ask for a contractor.</h2><p>We pass your request to an independent licensed contractor who covers Eugene, OR and nearby communities.</p></div>
+    <a class="btn btn-call btn-lg" href="tel:+15555555555">Call (555) 555-5555</a>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">Eugene Foundation Repair</p>
+      <p>Eugene Foundation Repair is a marketing and referral website. It is not a contractor and does not inspect, estimate, bid on or perform construction work. Requests are passed to an independent licensed contractor, who deals with you directly. We may be paid by that contractor.</p>
+      <p><strong>Phone:</strong> <a class="" href="tel:+15555555555">(555) 555-5555</a><br><strong>Email:</strong> <a href="mailto:info@example.com">info@example.com</a><br><strong>Hours:</strong> Mon–Sat 8:00am–6:00pm<br><strong>Address:</strong> ADDRESS TBD, Eugene, OR 97401<br><strong>Contractor receiving requests:</strong> none yet. Name and CCB license number go here once one signs up</p>
+    </div>
+    <div><p class="footer-h">Services</p><ul><li><a href="/crawl-space-foundation-repair">Crawl Space Foundation Repair</a></li><li><a href="/foundation-piers">Foundation Piers</a></li><li><a href="/house-leveling">House Leveling</a></li><li><a href="/foundation-crack-repair">Foundation Crack Repair</a></li><li><a href="/foundation-drainage">Foundation Drainage</a></li><li><a href="/seismic-retrofitting">Seismic Retrofitting</a></li><li><a href="/slab-foundation-repair">Slab Foundation Repair</a></li><li><a href="/foundation-inspection">Foundation Inspection</a></li></ul></div>
+    <div><p class="footer-h">Areas Covered</p><ul><li><a href="/">Foundation Repair in Eugene</a></li><li><a href="/foundation-repair-springfield-or">Foundation Repair in Springfield</a></li><li><a href="/foundation-repair-cottage-grove-or">Foundation Repair in Cottage Grove</a></li><li><a href="/foundation-repair-junction-city-or">Foundation Repair in Junction City</a></li><li><a href="/foundation-repair-creswell-or">Foundation Repair in Creswell</a></li><li><a href="/foundation-repair-veneta-or">Foundation Repair in Veneta</a></li></ul></div>
+    <div><p class="footer-h">About this site</p><ul><li><a href="/about">About This Site</a></li><li><a href="/foundation-tips">Blog</a></li><li><a href="/contact">Contact Us</a></li><li><a href="/foundation-repair-services">All Repair Types</a></li><li><a href="/areas-covered">All Areas Covered</a></li></ul></div>
+  </div>
+
+  <div class="wrap footer-map">
+    <div class="footer-map-text">
+      <h2 class="footer-h">Contact Eugene Foundation Repair</h2>
+      <address>
+        <strong>Eugene Foundation Repair</strong><br>
+        ADDRESS TBD<br>
+        Eugene, OR 97401<br>
+        <a class="" href="tel:+15555555555">(555) 555-5555</a>
+      </address>
+      <p>Website office only. This is not a contractor's shop or showroom.</p>
+      <p class="footer-map-links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Eugene%2C+OR" target="_blank" rel="noopener">Get Directions</a> &middot; <a href="https://www.google.com/maps/search/?api=1&amp;query=Eugene%2C+OR" target="_blank" rel="noopener">View on Google Maps</a></p>
+    </div>
+    <div class="footer-map-frame">
+      <iframe src="https://www.google.com/maps?q=Eugene%2C+OR&amp;output=embed" title="Map of Eugene Foundation Repair at ADDRESS TBD, Eugene, OR 97401" width="600" height="300" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+  <div class="wrap footer-bottom"><p>&copy; 2026 Eugene Foundation Repair &middot; Marketing and referral website, not a contractor. All rights reserved.</p><p class="footer-legal"><a href="/privacy-policy">Privacy Policy</a> &middot; <a href="/terms-and-conditions">Terms &amp; Conditions</a> &middot; <a href="/cookie-policy">Cookie Policy</a> &middot; <a href="/disclaimer">Disclaimer</a></p></div>
+</footer>
+<a class="mobile-call" href="tel:+15555555555" aria-label="Call (555) 555-5555">&#9742; Call Now: (555) 555-5555</a>
+</div>
+<script>
+(function () {
+  var btn = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-nav');
+  if (btn && nav) {
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? 'Close' : 'Menu';
+    });
+  }
+})();
+
+// Quote forms without a Web3Forms key: send nothing, say so, and open the phone link.
+document.querySelectorAll('form[data-tel]').forEach(function (form) {
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var s = form.querySelector('.form-status');
+    s.textContent = 'Your request was not sent. Online requests are not open yet, so please call.';
+    s.classList.add('show');
+    window.location.href = 'tel:' + form.dataset.tel;
+  });
+});
+
+// In the SitePanda editor preview, page links need the /site/<id> prefix. On a published site nothing changes.
+(function(){var m=location.pathname.match(/^\/(?:preview\/|site\/)[^\/]+/);if(!m)return;var base=location.pathname.indexOf('/site/')===0?m[0]:null;if(!base)return;
+document.querySelectorAll('.fr a[href^="/"]').forEach(function(a){a.setAttribute('href',base+a.getAttribute('href')+location.search);});})();
+document.querySelectorAll('.fr form.quote-form').forEach(function(f){if(f.querySelector('[name=access_key]'))return;f.addEventListener('submit',function(e){e.preventDefault();var s=f.querySelector('.form-status');if(s){s.hidden=false;s.textContent="This form isn't connected yet, so nothing was sent. Please call.";}});});
+</script>
